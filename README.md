@@ -5,9 +5,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=YERRAMSETTY%20PURANDESHWAR&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Red%20Team%20%7C%20Ethical%20Hacking&descAlignY=58&descSize=17" width="100%" alt="Header"/>
 
-<a href="https://github.com/Purandesh06">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Purandeshwar+%F0%9F%91%8B;Aspiring+Cybersecurity+Professional;Red+Team+%7C+Ethical+Hacking;Learning+%7C+Building+%7C+Practicing;Exploring+the+World+of+Cybersecurity+%F0%9F%94%90" alt="Typing SVG"/>
-</a>
 
 <br/>
 
