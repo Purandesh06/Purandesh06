@@ -107,15 +107,20 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 
 </div>
 
-### 📁 Project Details
+## 🚀 Projects & Practical Work
 
-| Project | Description | Technology |
-|:---|:---|:---|
-| 🐧 Linux System Information Tool | Collects and displays Linux system information, including hostname, OS details, kernel version, uptime, memory, disk usage, and logged-in users. | `Bash` `Linux` |
+Want to see the projects I've built and the work I'm currently exploring?
 
-🔗 **Repository:** [Linux-System-Information-Tool](https://github.com/Purandesh06/Linux-System-Information-Tool)
+Check out my GitHub repositories below.
 
----
+<div align="center">
+
+<a href="https://github.com/Purandesh06?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore My Projects"/>
+</a>
+
+</div>
+
 
 ## 📊 GitHub Statistics
 
