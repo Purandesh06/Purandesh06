@@ -5,7 +5,7 @@
 
 <!-- Animated typing line -->
 <a href="https://github.com/Purandesh06">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+YOUR+NAME+%F0%9F%91%8B;I+love+building+cool+projects+%F0%9F%9A%80;Always+learning+something+new+%F0%9F%93%9A;Open+to+collaboration+%F0%9F%A4%9D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Yerramsetty+Purandeshwar+%F0%9F%91%8B;I+love+building+cool+projects+%F0%9F%9A%80;Always+learning+something+new+%F0%9F%93%9A;Open+to+collaboration+%F0%9F%A4%9D" alt="Typing SVG" />
 </a>
 
 <br/>
