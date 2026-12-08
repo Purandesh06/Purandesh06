@@ -133,20 +133,6 @@ Check out my GitHub repositories below.
 
 </div>
 
----
-
-## 🎯 Current Learning Goals
-
-- 🔴 Strengthening Red Team and Penetration Testing skills
-- 🌐 Exploring Web Application Security
-- 🐧 Practicing Linux Privilege Escalation
-- 🪟 Learning Windows and Active Directory Security
-- 🔍 Improving Network Reconnaissance and Enumeration
-- 🐍 Developing Python and Bash automation scripts
-- 🧪 Practicing on TryHackMe and authorized cybersecurity labs
-- 📚 Studying MITRE ATT&CK and real-world attack techniques
-
----
 
 ## 🏆 Certifications & Achievements
 
