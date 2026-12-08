@@ -29,8 +29,6 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 
 - 🎓 **Education:** B.Tech – Computer Science and Engineering
 - 🔐 **Career Focus:** Red Team & Ethical Hacking
-- 💻 **Programming:** Python, Bash, C, JavaScript
-- 🐧 **Operating Systems:** Kali Linux, Ubuntu, Windows
 - 🌐 **Core Knowledge:** Networking, Linux, Windows, Web Security
 - 🛡️ **Security Areas:** Vulnerability Assessment, Penetration Testing, Active Directory Security
 - 🔭 **Currently Working On:** Cybersecurity projects and practical security labs
