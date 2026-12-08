@@ -28,13 +28,7 @@ I enjoy learning new security concepts, exploring tools, practicing in hands-on 
 Currently, I'm focusing on developing practical cybersecurity skills through hands-on labs, security tools, scripting, and personal projects.
 
 - 🎓 **Education:** B.Tech – Computer Science and Engineering
-- 🔐 **Career Focus:** Red Team & Ethical Hacking
-- 🌐 **Core Knowledge:** Networking, Linux, Windows, Web Security
-- 🛡️ **Security Areas:** Vulnerability Assessment, Penetration Testing, Active Directory Security
-- 🔭 **Currently Working On:** Cybersecurity projects and practical security labs
-- 🌱 **Currently Learning:** Advanced Penetration Testing, Red Team Operations, and Active Directory Security
 - 💼 **Looking For:** Entry-Level Cybersecurity Opportunities
-- 📫 **Email:** yerramsettypurandeshwar@gmail.com
 
 > "The more I learn about cybersecurity, the more I realize how much there is left to explore."
 
