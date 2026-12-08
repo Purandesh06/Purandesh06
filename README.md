@@ -11,7 +11,7 @@
 <br/>
 
 <!-- Profile badges -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Purandesh06&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&logo=github&color=0a9396" alt="Followers"/>
 <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=Total%20Stars&style=for-the-badge&logo=github&color=ee9b00" alt="Stars"/>
 
