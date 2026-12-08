@@ -59,6 +59,7 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows&theme=dark" alt="Operating Systems"/>
 </p>
 
+
 ### 🔐 Cybersecurity Tools
 
 <p>
@@ -67,14 +68,19 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SearchSploit-333333?style=for-the-badge&logo=linux&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLmap-CC2927?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hydra-333333?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/John%20the%20Ripper-444444?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hashcat-222222?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Maltego-4B0082?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/SpiderFoot-008080?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Wazuh-4A90E2?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Snort-EA4335?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Suricata-F36F21?style=for-the-badge&logoColor=white"/>
 </p>
+
 
 ### 🌐 Networking & Security Concepts
 
