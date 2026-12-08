@@ -28,8 +28,6 @@ I enjoy learning new security concepts, exploring tools, practicing in hands-on 
 Currently, I'm focusing on developing practical cybersecurity skills through hands-on labs, security tools, scripting, and personal projects.
 
 - 🎓 **Education:** B.Tech – Computer Science and Engineering
-- 🏫 **University:** KL University
-- 📅 **Graduation:** 2026
 - 🔐 **Career Focus:** Red Team & Ethical Hacking
 - 💻 **Programming:** Python, Bash, C, JavaScript
 - 🐧 **Operating Systems:** Kali Linux, Ubuntu, Windows
@@ -38,7 +36,6 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 - 🔭 **Currently Working On:** Cybersecurity projects and practical security labs
 - 🌱 **Currently Learning:** Advanced Penetration Testing, Red Team Operations, and Active Directory Security
 - 💼 **Looking For:** Entry-Level Cybersecurity Opportunities
-- 📍 **Location:** India
 - 📫 **Email:** yerramsettypurandeshwar@gmail.com
 
 > "The more I learn about cybersecurity, the more I realize how much there is left to explore."
@@ -82,18 +79,6 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 </p>
 
 
-### 🌐 Networking & Security Concepts
-
-- TCP/IP, DNS, HTTP/HTTPS
-- OSI Model and Network Protocols
-- Network Scanning and Enumeration
-- Vulnerability Assessment
-- Web Application Security
-- OWASP Top 10
-- Authentication and Authorization
-- Active Directory Fundamentals
-- MITRE ATT&CK Framework
-- Linux and Windows Security
 
 ### ⚙️ Development & Other Tools
 
