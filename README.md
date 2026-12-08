@@ -21,9 +21,9 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Yerramsetty Purandeshwar**, an aspiring Cybersecurity Professional and Red Team enthusiast with a B.Tech in Computer Science and Engineering from **KL University (2026)**.
+Hi, I'm **Yerramsetty Purandeshwar**, a B.Tech Computer Science and Engineering graduate from **KL University (2026)**, interested in Cybersecurity, Red Teaming, and Ethical Hacking.
 
-I'm passionate about understanding how systems, networks, and web applications work, identifying security vulnerabilities, and learning how to secure digital environments.
+I enjoy learning new security concepts, exploring tools, practicing in hands-on labs, and understanding how to identify and fix security vulnerabilities.
 
 Currently, I'm focusing on developing practical cybersecurity skills through hands-on labs, security tools, scripting, and personal projects.
 
