@@ -26,7 +26,7 @@
 - 👯 I'm looking to collaborate on **TYPE OF PROJECTS**
 - 💬 Ask me about **TOPICS YOU KNOW**
 - 📍 Based in **YOUR CITY, COUNTRY**
-- ⚡ Fun fact: **SOMETHING INTERESTING ABOUT YOU**
+- ⚡ Fun fact: **SOMETHING INTERESTING ABOUT YOU Hello world
 
 ---
 
