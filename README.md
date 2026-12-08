@@ -97,15 +97,6 @@ Currently, I'm focusing on developing practical cybersecurity skills through han
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Purandesh06/Linux-System-Information-Tool">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Purandesh06&repo=Linux-System-Information-Tool&theme=tokyonight&hide_border=true" alt="Linux System Information Tool"/>
-</a>
-
-</div>
 
 ## 🚀 Projects & Practical Work
 
