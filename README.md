@@ -21,14 +21,21 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 I'm currently working on **YOUR CURRENT PROJECT**
-- 🌱 I'm learning **TECH / SKILL YOU ARE LEARNING**
-- 👯 I'm looking to collaborate on **TYPE OF PROJECTS**
-- 💬 Ask me about **TOPICS YOU KNOW**
-- 📍 Based in **YOUR CITY, COUNTRY**
-- ⚡ Fun fact: **SOMETHING INTERESTING ABOUT YOU Hello world
+Hi, I'm **YOUR NAME** 👋, a **fresher** and aspiring **Software Developer / Web Developer / Data Analyst** (pick one) who recently completed **B.Tech / BCA / B.Sc in YOUR BRANCH** from **YOUR COLLEGE**.
 
----
+I enjoy turning ideas into working projects, and I'm actively looking for my first opportunity where I can learn, contribute and grow with a great team.
+
+- 🎓 Education: **Degree, College, Year of passing**
+- 💻 Skills: **Python, Java, HTML, CSS, JavaScript** (list your own)
+- 🔭 Currently building: **YOUR PROJECT NAME**
+- 🌱 Currently learning: **DSA / React / SQL / Git**
+- 🧩 Practicing problem solving on **LeetCode / HackerRank / CodeChef**
+- 💼 Looking for: **Internships and entry-level roles**
+- 📍 Based in: **Hyderabad, India**
+- 📫 Reach me at: **your.email@example.com**
+- ⚡ Fun fact: **SOMETHING ABOUT YOU**
+
+> 💡 *"I may be a fresher, but I'm a fast learner who is ready to work hard and add value from day one."*
 
 ## 🛠️ Tech Stack & Tools
 
